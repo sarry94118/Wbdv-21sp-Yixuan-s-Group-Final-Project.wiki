@@ -18,5 +18,6 @@ Heroku link:https://petfindersearch.herokuapp.com/
 The search criteria support either 'dog' or 'cat', the result should list all adoptable dogs or cats, 
 
 
+And it is able to select dog or cat to see details on them.
 
 

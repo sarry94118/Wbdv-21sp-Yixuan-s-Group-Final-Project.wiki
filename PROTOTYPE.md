@@ -21,6 +21,7 @@ The search criteria support either 'dog' or 'cat', the result should list all ad
 
 And it is able to select dog or cat to see details on them.
 
+![dog2](https://user-images.githubusercontent.com/77592135/112742732-089e3200-8f46-11eb-922c-7708083f11b2.jpg)
 
 
 

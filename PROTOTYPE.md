@@ -22,6 +22,13 @@ Heroku link:https://petfindersearch.herokuapp.com/
 
 
 
+### The search field allows users to type 'Bredd' name
+
+![dog_search](https://user-images.githubusercontent.com/77592135/112906391-f684d680-90a0-11eb-971f-0347436ad036.jpg)
+
+
+
+
 
 ### results allow selecting a dog or a cat to see details on them.
 

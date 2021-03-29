@@ -17,7 +17,7 @@ Heroku link:https://petfindersearch.herokuapp.com/
 
 
 
-### The search criteria support either 'dog' or 'cat', the result should list all adoptable dogs or cats, 
+### The search criteria support either 'dog' or 'cat'
 ![dogcat](https://user-images.githubusercontent.com/77592135/112906307-d228fa00-90a0-11eb-9321-978db8388f43.jpg)
 
 
@@ -27,7 +27,9 @@ Heroku link:https://petfindersearch.herokuapp.com/
 ![dog_search](https://user-images.githubusercontent.com/77592135/112906391-f684d680-90a0-11eb-971f-0347436ad036.jpg)
 
 
+the result should list related dogs
 
+![dog-result](https://user-images.githubusercontent.com/77592135/112906524-27fda200-90a1-11eb-9ac5-24347a7875ce.jpg)
 
 
 ### results allow selecting a dog or a cat to see details on them.

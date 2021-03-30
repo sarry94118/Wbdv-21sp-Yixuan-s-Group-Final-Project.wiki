@@ -22,7 +22,7 @@ Heroku link:https://petfindersearch.herokuapp.com/
 
 
 
-### The search field allows users to type 'Bredd' name
+### The search field allows users to type 'Breed' name
 
 ![dog_search](https://user-images.githubusercontent.com/77592135/112906391-f684d680-90a0-11eb-971f-0347436ad036.jpg)
 
@@ -32,7 +32,7 @@ the result should list related dogs
 ![dog-result](https://user-images.githubusercontent.com/77592135/112906524-27fda200-90a1-11eb-9ac5-24347a7875ce.jpg)
 
 
-### results allow selecting a dog or a cat to see details on them.
+### results show more details on this pet
 
 ![dog2](https://user-images.githubusercontent.com/77592135/112742732-089e3200-8f46-11eb-922c-7708083f11b2.jpg)
 

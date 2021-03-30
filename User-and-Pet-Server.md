@@ -7,4 +7,4 @@ The Heroku Link for user: https://petfinderserver.herokuapp.com/api/users
 
 
 The Heroku Link for pet: https://petfinderserver.herokuapp.com/api/pets
-![petserver](https://user-images.githubusercontent.com/77592135/113067442-31eed600-9171-11eb-8b57-13b1b49fd52d.jpg)
+![petserver](https://user-images.githubusercontent.com/77592135/113067442-31eed600-9171-11eb-8b57-13b1b49fd52d.jpg=250x250)
